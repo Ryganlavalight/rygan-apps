@@ -1,5 +1,10 @@
+2c1eeb0b58c9655039ef5cce4c165ff4efa6a114dd152d86bde3cf0b6f2ff0d0 2048 Push equal numbers together. Can you get to 2048?
+922f420d3761cbb4761374694bee1797304486a4f27c2180ca6c7edb53030867 blocks Falling blocks. Fill whole rows to make them go away.
 f00a57d3366552d4dd693c6fc8084698ae35db414ef50ba44abba57769b38099 guess Find the number that RYGAN is thinking of.
+61d9bedaf7e9039ca03fc30e9b5b2ecdb6debe84facef0c68a27a5aba3b54e13 js JavaScript: write and run your own programs.
 835181f210824bdb63581f52cd4524b459b029d0b7c2d09f7a6d9b02e8e4d303 life Cells are born, live and die. Just watch.
 59757b84ff87285535035959c0e0680d3568ac8601d1d87fc084c646f0592e81 oops Crashes on purpose. That doesn't bother RYGAN.
 b88f679fc0cf1be2e36d3cff6d2941858cc27ba59ed5b245cea3b3b622057a9e snake Eat the apples, and don't run into the wall or yourself.
-25290919383c9b72928fa941e44b70c1a0bcc1aa430d6837f50c1017a1199303 lua Write and run your own little programs. By Lua.org.
+25290919383c9b72928fa941e44b70c1a0bcc1aa430d6837f50c1017a1199303 lua Lua: write and run your own programs.
+755f04cc871d54110b439da3ce0d8c1e7ef087e05f80c08ddd3fdd93c0ca21d2 python Python: write and run your own programs.
+9e7258380fe3d2400dc1329f29f5a06601f121296ae2d26495a389856662e3c1 adventure Explore a cave. To keep your game: run adventure -a game
