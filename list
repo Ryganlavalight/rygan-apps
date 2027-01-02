@@ -1,6 +1,9 @@
 5a60e461f815098b7947df0ee43ac65eaeb0875a7fdb73c12f6eb04ec1e7bc99 2048 Push equal numbers together. Can you get to 2048?
+54207712782644ccc76416e045b05bbd9379af0502861dcec51adeec692529f3 ai Ask an AI on your own server, or let it write an app.
 c087d3d9d0bc2e0ae9591e44e9dbb3acdeb163859c76f2ebcbf8310158759c05 blocks Falling blocks. Fill whole rows to make them go away.
+9a463de3f463d44c52d2e378760e45dbe47831fa24941ee0e2998670aa851fb2 chat Chat with other RYGANs in your home, send files and play four in a row.
 0dca0f34a670593879b0b7e908d2410a71c6b28f49ece233efbf34c1a008fc43 guess Find the number that RYGAN is thinking of.
+a2eddab0374c8c94c169c06de768d165684016905d26c306790c07c8fd86a0c9 guestbook A guest book for your website. To open it, type: page guestbook guestbook guests
 61d9bedaf7e9039ca03fc30e9b5b2ecdb6debe84facef0c68a27a5aba3b54e13 js JavaScript: write and run your own programs.
 6b5e0f5659f551c05077dafa684eefbb58711b993333305f9e945db573962a3b life Cells are born, live and die. Just watch.
 59757b84ff87285535035959c0e0680d3568ac8601d1d87fc084c646f0592e81 oops Crashes on purpose. That doesn't bother RYGAN.
@@ -9,3 +12,4 @@ dd65fab1153ce50d2c27bf3049c5a82884444753e2c99d4c7fd96b1e8f2e566e snake Eat the a
 755f04cc871d54110b439da3ce0d8c1e7ef087e05f80c08ddd3fdd93c0ca21d2 python Python: write and run your own programs.
 9e7258380fe3d2400dc1329f29f5a06601f121296ae2d26495a389856662e3c1 adventure Explore a cave. To keep your game: run adventure -a game
 d1276966e7ecd6bc18e3a17af63ca936fb5b655bb427da10395cbc59e87bb8e2 nano The editor that most Linux PCs have. To write a file: run nano notes
+b8af59e344aa265c02d185b34376e7e9b7b633cb53036fdafe45d840bfe63845 doom Doom, the game from 1993, with the free levels of Freedoom.
